@@ -1,0 +1,278 @@
+
+.bar-page {
+  background: #f8f7f2;
+  color: #211b17;
+}
+
+.bar-hero {
+  height: 85vh;
+  min-height: 600px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #171310;
+  color: white;
+}
+
+.bar-hero-image {
+  position: absolute;
+  inset: 0;
+  background-image: url("/images/Bar.jpeg");
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.02);
+}
+
+.bar-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(15, 12, 10, 0.88),
+    rgba(15, 12, 10, 0.48),
+    rgba(15, 12, 10, 0.12)
+  );
+}
+
+.bar-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+  padding: 0 9%;
+}
+
+.bar-hero-content h1,
+.bar-rental h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(48px, 7vw, 88px);
+  font-weight: 400;
+  line-height: 1.05;
+  margin: 24px 0;
+}
+
+.bar-hero-content h1 em,
+.bar-rental h2 em,
+.bar-intro h2 em,
+.bar-feature-heading h2 em {
+  color: #c4a36b;
+  font-weight: 400;
+}
+
+.bar-hero-content p,
+.bar-rental-content p {
+  max-width: 480px;
+  color: #ddd5ca;
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+.bar-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+.bar-primary,
+.bar-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 22px;
+  text-decoration: none;
+  font-size: 12px;
+  transition: 0.3s ease;
+}
+
+.bar-primary {
+  background: #c4a36b;
+  color: #211b17;
+}
+
+.bar-primary:hover {
+  background: #dfc18c;
+}
+
+.bar-secondary {
+  color: white;
+  border-bottom: 1px solid #c4a36b;
+}
+
+.bar-hero-bottom {
+  position: absolute;
+  bottom: 30px;
+  left: 9%;
+  right: 9%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #eee6db;
+  z-index: 2;
+}
+
+.bar-hero-bottom a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.bar-intro {
+  padding-top: 120px;
+  padding-bottom: 120px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 80px;
+}
+
+.bar-intro h2,
+.bar-feature-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 22px 0;
+}
+
+.bar-intro-copy p {
+  font-size: 13px;
+  line-height: 2;
+  color: #756d64;
+  max-width: 480px;
+  margin-bottom: 18px;
+}
+
+.bar-intro-image {
+  height: 470px;
+  overflow: hidden;
+}
+
+.bar-intro-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.7s ease;
+}
+
+.bar-intro-image:hover img {
+  transform: scale(1.04);
+}
+
+.bar-features {
+  background: #211b17;
+  color: #fff;
+  padding: 100px 9%;
+}
+
+.bar-feature-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.bar-feature-heading h2 {
+  font-size: clamp(35px, 4vw, 48px);
+}
+
+.bar-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 45px;
+}
+
+.bar-feature {
+  border-top: 1px solid #ffffff30;
+  padding-top: 30px;
+}
+
+.bar-feature svg {
+  color: #c4a36b;
+  margin-bottom: 22px;
+}
+
+.bar-feature h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 13px;
+}
+
+.bar-feature p {
+  font-size: 12px;
+  line-height: 1.9;
+  color: #bcb2a7;
+}
+
+.bar-rental {
+  background:
+    linear-gradient(rgba(22, 17, 13, 0.85), rgba(22, 17, 13, 0.85)),
+    url("/images/Bar.jpeg") center/cover;
+  padding: 110px 9%;
+  color: white;
+  text-align: center;
+}
+
+.bar-rental-content {
+  max-width: 700px;
+  margin: auto;
+}
+
+.bar-rental h2 {
+  font-size: clamp(40px, 6vw, 65px);
+}
+
+.bar-rental-content p {
+  margin: 0 auto 30px;
+}
+
+@media (max-width: 768px) {
+  .bar-hero {
+    min-height: 650px;
+    height: 85vh;
+  }
+
+  .bar-hero-content {
+    padding: 0 7%;
+  }
+
+  .bar-hero-content h1 {
+    font-size: 52px;
+  }
+
+  .bar-hero-bottom {
+    left: 7%;
+    right: 7%;
+    font-size: 8px;
+  }
+
+  .bar-intro {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .bar-intro-image {
+    height: 350px;
+  }
+
+  .bar-features {
+    padding: 75px 7%;
+  }
+
+  .bar-feature-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .bar-rental {
+    padding: 80px 7%;
+  }
+
+  .bar-hero-actions {
+    gap: 15px;
+  }
+}
